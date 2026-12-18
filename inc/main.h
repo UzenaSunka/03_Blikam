@@ -7,18 +7,18 @@
 
 
 #define L1_PORT DB_LED1_PORT
-#define L1_PIN DB_LED1_PIN
-#define L2_PORT DB_LED2_PORT
-#define L2_PIN DB_LED2_PIN
-#define L3_PORT DB_LED4_PORT
-#define L3_PIN DB_LED4_PIN
+#define L1_PIN  DB_LED1_PIN
+#define L2_PORT DB_LED4_PORT
+#define L2_PIN  DB_LED4_PIN
+#define L3_PORT DB_LED2_PORT
+#define L3_PIN  DB_LED2_PIN
 
-#define S1_PORT DB_S1_PORT
-#define S1_PIN DB_S1_PIN
-#define S2_PORT DB_S2_PORT
-#define S2_PIN DB_S2_PIN
-#define S3_PORT DB_S3_PORT
-#define S3_PIN DB_S3_PIN
+#define S_SW_PORT DB_S3_PORT
+#define S_SW_PIN  DB_S3_PIN
+#define S_PLUS_PORT DB_S2_PORT
+#define S_PLUS_PIN  DB_S2_PIN
+#define S_MINUS_PORT DB_S1_PORT
+#define S_MINUS_PIN  DB_S1_PIN
 
 
 /******************   Pins    ******************************/
